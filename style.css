@@ -1,0 +1,181 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  color: white;
+  font-size: 50px;
+}
+
+body {
+  margin: 0px;
+  background-color: black;
+  background-image: url(bg1.webp);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+
+h1 {
+  text-align: center;
+  color: white;
+  background-color: rgba(0,0,0,0.65);
+  font-style: italic;
+  font-size: 100px;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  h1{
+    font-size: 50px;
+  }
+}
+
+.navbar ul{
+  list-style-type: none;
+  background-color: rgba(0,0,0,0.65);
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+  font-style: italic;font-size: 22px;
+}
+
+.navbar a:hover{
+  background-color: white;
+  color: black;
+}
+
+.navbar li{
+  float: left;
+}
+
+@media (max-width:600px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+.content{
+  max-width: 1000px;
+  width: 90%;
+  margin: 0 auto;
+  background-color: rgba(0,0,0,0.65);
+  color: white;
+  font-size: 20px;
+  text-align: center;
+
+}
+.content h2 {
+  font-style: italic;
+}
+
+.content h3 {
+  font-style: italic;
+}
+
+.content h4 {
+  font-style: italic;
+}
+.content p{
+  padding: 10px;
+  font-style: normal;
+}
+
+@media (max-width: 600px) {
+  p{
+    font-size: 15px;
+  }
+}
+
+.box{
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 20px;
+  padding: 15px;
+  margin-top: 10px;
+  
+}
+
+.box img{
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.box div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+@media (max-width:600px){
+  .box img{
+    width: 150px;
+    height: 150px;
+  }
+}
+
+.responsive {
+  width: 200px;
+  height: auto;
+}
+
+.italiana{
+  font-family: 'Italiana'; font-size: 20px;
+}
+
+.gallery{
+  max-width: 1000px;
+  width: 90%;
+  margin: 0 auto;
+  padding-bottom: 50px;
+  background-color: rgba(0,0,0,0.65);
+  color: white;
+  text-align: center;
+}
+
+.gallery h3{
+  font-style: italic;
+  font-size: 30px;
+}
+.gallery p{
+  font-style: normal;
+  font-size: 20px;
+}
+
+.gallery img{
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  justify-content: flex-end;
+}
+
+@media (max-width:600px){
+  .gallery img{
+    width: 200px;
+    height: 200px;
+  }
+}
+
